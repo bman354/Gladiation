@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3 uid="uid://bq1qhu1ecuamk"]
+
+[ext_resource type="MeshLibrary" uid="uid://bfjav8iya6jo3" path="res://assets/meshlib.tres" id="1_0wfyh"]
+[ext_resource type="PackedScene" uid="uid://chggrrrxbpl25" path="res://scenes/player.tscn" id="2_0wfyh"]
+
+[node name="main" type="Node3D"]
+
+[node name="GridMap" type="GridMap" parent="."]
+mesh_library = ExtResource("1_0wfyh")
+collision_mask = 0
+data = {
+"cells": PackedInt32Array(0, 65535, 15)
+}
+
+[node name="Player" parent="." instance=ExtResource("2_0wfyh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.6886277, 5.3329263, 1.2185326)
+collision_layer = 2
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1.1924881e-08, 1, 0, -1, 1.1924881e-08, 0, 27.793743, 0)
+light_energy = 0.25
